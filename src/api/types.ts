@@ -1,14 +1,8 @@
-export interface DeviceData {
-  [key: string]: string | number;
+export interface Post {
+  id: number;
+  userId: number;
+  title: string;
+  body: string;
 }
 
-export interface Device {
-  id: string;
-  name: string;
-  data?: DeviceData | null;
-}
-
-export interface DevicePayload {
-  name: string;
-  data?: DeviceData;
-}
+export type PostPayload = Omit<Post, 'id'>;

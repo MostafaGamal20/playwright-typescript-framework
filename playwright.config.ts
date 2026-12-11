@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const UI_BASE_URL = process.env.UI_BASE_URL ?? 'https://www.saucedemo.com';
-const API_BASE_URL = process.env.API_BASE_URL ?? 'https://api.restful-api.dev';
+const API_BASE_URL = process.env.API_BASE_URL ?? 'https://jsonplaceholder.typicode.com';
 
 export default defineConfig({
   timeout: 30_000,
